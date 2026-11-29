@@ -1,0 +1,12 @@
+# Device info
+ro.product.odm.model=CPH2771
+ro.product.odm.name=CPH2771
+ro.vendor.oplus.radio.sar_regionmark=FCC
+ro.vendor.oplus.regionmark=US
+
+# eSIM
+ro.vendor.oplus.radio.esim.feature=2
+
+# Key attestation
+ro.product.model_for_attestation=CPH2771
+ro.product.name_for_attestation=CPH2771
