@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 15R (CPH2769_17.0.1.200(EX01)).
+## are from OnePlus 15R (CPH2769_17.0.2.300(EX01)).
 
 # ACDB
 odm/etc/acdbdata/FTM/acdb_cal.acdb
